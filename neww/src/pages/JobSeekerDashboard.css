@@ -1,0 +1,48 @@
+.jobseeker-dashboard-container {
+  display: flex;
+  max-width: 1000px;
+  margin: 20px auto;
+  gap: 20px;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 200px;
+  background: #004080;
+  color: white;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar h3 {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.sidebar button {
+  padding: 10px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #0066cc;
+  color: white;
+  transition: 0.2s;
+}
+
+.sidebar button:hover {
+  background: #0052a3;
+}
+
+.sidebar button.active {
+  background: #ff9933;
+  color: #000;
+}
+
+/* Main content */
+.main-content {
+  flex: 1;
+}
